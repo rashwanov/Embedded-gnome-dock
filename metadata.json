@@ -1,0 +1,6 @@
+{
+  "uuid": "embedded-dock@moudy",
+  "name": "Embedded Dock",
+  "description": "Makes Dash to Dock look embedded in the screen edge",
+  "shell-version": ["51"]
+}
