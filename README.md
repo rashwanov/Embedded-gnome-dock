@@ -18,3 +18,13 @@ Optional: Hide Top Bar, for an auto-hiding top bar
 The frame and dock styling apply to the primary monitor only
 One fixed dark colour (#2a2236), with no settings window yet
 Overrides your shell theme's colours for the top bar, menus and dock
+
+
+## Screenshots 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7234f835-cfb1-414f-a805-7d09e0ebe549" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ad37f72-56eb-4c2c-aac1-058817b7a850" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ace4f302-44a7-4fa5-aec0-f43e272a4d27" />
+
