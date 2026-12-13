@@ -8,10 +8,10 @@ Maximised windows stay inside the frame
 
 ## Requirements
 
-GNOME Shell =< 50
-Dash to Dock, with the dock at the bottom and panel mode turned off
-Top bar at the top of the screen
-Optional: Hide Top Bar, for an auto-hiding top bar
+- GNOME Shell =< 50
+- Dash to Dock, with the dock at the bottom and panel mode turned off
+- Top bar at the top of the screen
+- Optional: Hide Top Bar, for an auto-hiding top bar
 
 ## Limitations
 
