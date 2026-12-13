@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.embedded-dock" path="/org/gnome/shell/extensions/embedded-dock/">
+    <key name="color" type="s">
+      <default>'#2a2236'</default>
+      <summary>Color of the frame, dock, menus and top bar</summary>
+    </key>
+    <key name="border" type="i">
+      <range min="1" max="40"/>
+      <default>6</default>
+      <summary>Frame thickness</summary>
+    </key>
+    <key name="radius" type="i">
+      <range min="0" max="60"/>
+      <default>20</default>
+      <summary>Desktop corner radius</summary>
+    </key>
+    <key name="flare" type="i">
+      <range min="0" max="60"/>
+      <default>20</default>
+      <summary>Dock and menu curve size</summary>
+    </key>
+    <key name="dock-radius" type="i">
+      <range min="0" max="40"/>
+      <default>22</default>
+      <summary>Dock corner radius</summary>
+    </key>
+    <key name="menu-radius" type="i">
+      <range min="0" max="40"/>
+      <default>24</default>
+      <summary>Menu corner radius</summary>
+    </key>
+  </schema>
+</schemalist>
