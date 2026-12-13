@@ -1,0 +1,7 @@
+{
+  "uuid": "embedded-dock@rashwanov",
+  "name": "Embedded Dock",
+  "description": "Makes Dash to Dock, top bar and menus look embedded in the screen edge",
+  "shell-version": ["51"],
+  "url": "https://github.com/rashwanov/Embedded-gnome-dock/"
+}

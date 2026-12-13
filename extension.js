@@ -3,11 +3,25 @@ import Cairo from 'cairo';
 import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
+<<<<<<< HEAD
 const SCHEMA = 'org.gnome.shell.extensions.embedded-dock';
 
 // Filled from the settings window by _loadSettings()
 let COLOR, BORDER, RADIUS, FLARE, DOCK_RADIUS, MENU_RADIUS, CSS_COLOR, DOCK_STYLE;
 
+=======
+// Tweak these
+const COLOR = [42, 34, 54];   // #2a2236: frame, dock, menus and top bar
+const BORDER = 6;             // frame thickness (left, right, bottom)
+const RADIUS = 20;            // desktop corners
+const FLARE = 20;             // curve where the dock meets the frame
+const DOCK_RADIUS = 22;       // dock top corners
+const MENU_RADIUS = 24;       // bottom corners of top bar menus
+
+const CSS_COLOR = `rgb(${COLOR.join(',')})`;
+const DOCK_STYLE = `background-color: ${CSS_COLOR}; border: none; box-shadow: none; ` +
+    `border-radius: ${DOCK_RADIUS}px ${DOCK_RADIUS}px 0 0; margin-bottom: 0;`;
+>>>>>>> f5c6ed85dca0fbfc7480c67eacc6ebb7ba400946
 // See-through, so the frame behind gives the bar exactly the same color
 const PANEL_STYLE = 'background-color: transparent; background-image: none; ' +
     'background-gradient-direction: none; border: none; box-shadow: none; border-image: none;';
@@ -25,6 +39,7 @@ function find(actor, match) {
 }
 
 export default class EmbeddedDock extends Extension {
+<<<<<<< HEAD
     _loadSettings() {
         const hex = /^#[0-9a-f]{6}$/i;
         let color = this._settings.get_string('color');
@@ -55,6 +70,12 @@ export default class EmbeddedDock extends Extension {
         this._frame = new St.DrawingArea({reactive: false});
         Main.layoutManager.addChrome(this._frame, {trackFullscreen: true});
         this._repaintId = this._frame.connect('repaint', () => this._draw());
+=======
+    enable() {
+        this._frame = new St.DrawingArea({reactive: false});
+        Main.layoutManager.addChrome(this._frame, {trackFullscreen: true});
+        this._frame.connect('repaint', () => this._draw());
+>>>>>>> f5c6ed85dca0fbfc7480c67eacc6ebb7ba400946
 
         // Invisible strips so maximized windows stay inside the frame
         this._struts = ['top', 'left', 'right', 'bottom'].map(side => {
@@ -288,8 +309,11 @@ export default class EmbeddedDock extends Extension {
     }
 
     disable() {
+<<<<<<< HEAD
         this._settings.disconnect(this._settingsId);
         this._settings = null;
+=======
+>>>>>>> f5c6ed85dca0fbfc7480c67eacc6ebb7ba400946
         global.stage.disconnect(this._paintId);
         Main.layoutManager.disconnect(this._monitorsId);
         Main.overview.disconnect(this._showingId);
@@ -311,10 +335,16 @@ export default class EmbeddedDock extends Extension {
             Main.layoutManager.removeChrome(actor);
             actor.destroy();
         }
+<<<<<<< HEAD
         this._frame.disconnect(this._repaintId);
         Main.layoutManager.removeChrome(this._frame);
         this._frame.destroy();
         this._frame = null;
         this._bg = this._dock = this._struts = this._key = null;
+=======
+        Main.layoutManager.removeChrome(this._frame);
+        this._frame.destroy();
+        this._frame = this._bg = this._dock = this._struts = this._key = null;
+>>>>>>> f5c6ed85dca0fbfc7480c67eacc6ebb7ba400946
     }
 }
